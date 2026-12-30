@@ -1,0 +1,33 @@
+---
+Title: Systems / NPC Connection System
+Game: As The Bell Tolls
+Owner: Carey Clement Jr
+Created: July, 2026
+Updated: December, 2026
+Version: 0.0.1
+---
+
+## Information
+
+- Each NPC has a Connection Bond.
+- The Connection Bond is denoted by key icons, showing the progression of their intimacy and trust level with the player.
+- The Connection Bond only becomes available after the NPC's Friendship Bond reaches 4 Hearts.
+- Each NPC starts with 0 keys, and can have a maximum of 6 keys.
+- Each NPC has a Connection Event or Connection Quest every 2 keys (2, 4, 6).
+- An NPC can accept a marriage proposal after 4 keys.
+- An NPC married to the player can start a family at 6 keys.
+- Once an NPC reaches a new Key level, they cannot lose those number of Keys, even if losing Connection Points.
+
+---
+
+## Key Progression
+
+| Heart Level | Connection Level | To Next Level
+|--------------|------------------|---|
+| 0            | Trusted          | 100 (100)
+| 1            | Trusted          | 150 (250)
+| 2            | Trusted          | 200 (450)
+| 3            | Bonded           | 250 (700)
+| 4            | Bonded           | 300 (1,000)
+| 5            | Bonded           | 350 (1,350)
+| 6            | Kindred          | n/a
